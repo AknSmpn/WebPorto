@@ -49,3 +49,36 @@ if (copyBox && emailLabel) {
     });
   });
 }
+
+// Modal Tentang Saya
+const openAboutBtn = document.getElementById("open-about");
+const closeAboutBtn = document.getElementById("close-about");
+const aboutModal = document.getElementById("about-modal");
+
+function setAboutModalOpen(isOpen) {
+  if (!aboutModal) return;
+  aboutModal.classList.toggle("is-open", isOpen);
+  aboutModal.setAttribute("aria-hidden", String(!isOpen));
+}
+
+if (openAboutBtn && aboutModal) {
+  openAboutBtn.addEventListener("click", () => setAboutModalOpen(true));
+}
+
+if (closeAboutBtn) {
+  closeAboutBtn.addEventListener("click", () => setAboutModalOpen(false));
+}
+
+if (aboutModal) {
+  aboutModal.addEventListener("click", (event) => {
+    if (event.target === aboutModal) {
+      setAboutModalOpen(false);
+    }
+  });
+}
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    setAboutModalOpen(false);
+  }
+});

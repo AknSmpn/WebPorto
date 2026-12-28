@@ -13,7 +13,7 @@
 
     <div class="profile-wrap">
       <!-- Ganti src dengan foto kamu (taruh satu folder dengan index.html) -->
-      <img src="PP.png" alt="Foto Profil" class="avatar" onerror="this.src='https://via.placeholder.com/200'" />
+      <img src="PP.png" alt="Foto Profil" class="avatar" onerror="this.src='https://placehold.co/200'" />
     </div>
 
     <h1>Muhammad Chesta Adabi</h1>
@@ -55,6 +55,7 @@
 
     <div class="section-title">Temukan Saya</div>
     <div class="links">
+      <a href="tentang.html" class="action-btn">Tentang Saya</a>
       <a href="https://github.com/AknSmpn" target="_blank" rel="noopener">GitHub</a>
       <a href="https://instagram.com/cestaaaaaaa_" target="_blank" rel="noopener">Instagram</a>
       <a href="https://tiktok.com/@cestaaaaaaaa" target="_blank" rel="noopener">TikTok</a>
@@ -62,6 +63,14 @@
     </div>
   </main>
 
+  <script src="transition.js"></script>
   <script src="script.js"></script>
+
+  <audio id="bg-music" src="music.mp3" autoplay loop preload="auto"></audio>
+  <button type="button" class="music-toggle" id="music-toggle" aria-pressed="false" aria-label="Putar atau jeda musik latar">
+    ▶ Play
+  </button>
+  <script src="music.js"></script>
+
 </body>
 </html>
